@@ -4,75 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title></title>
-    <style>
-      body {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-direction: column;
-      }
-      button > img {
-        height: 40px;
-      }
-      .nav-bar {
-        background: #fef3d0;
-        border-radius: 60px;
-        padding: 28px 28px 32px;
-        width: 320px;
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-      }
-      .shop-banner {
-        background: #fdd96e;
-        border-radius: 50px;
-        padding: 18px 24px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 14px;
-        border: none;
-      }
-      .shop-title {
-        font-size: 28px;
-        font-weight: 700;
-        color: #701e02;
-      }
-      .nav-btn {
-        font-weight: 700;
-        font-size: 13px;
-        color: #6e1200;
-        background: #fdd96e;
-        border: none;
-        border-radius: 50px;
-        padding: 16px 35px;
-        width: 47%;
-      }
-      .btn {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 18px;
-        justify-content: center;
-        align-items: center;
-      }
-      .product-container {
-        display: flex;
-        flex-direction: column;
-        width: 300px;
-        border-radius: 20px;
-
-        background: #fffbf0;
-      }
-    </style>
+    <link rel="stylesheet" href="./assets/imgs/css/style.css" />
   </head>
   <body>
     <header>
       <div class="nav-bar">
-        <button class="shop-banner">
-          <img src="./assets/imgs/logo.png" alt="" />
-          <span class="shop-title">SHOP</span>
-        </button>
         <div class="btn">
+          <button class="shop-banner">
+            <img src="./assets/imgs/logo.png" alt="" />
+            <span class="shop-title">SHOP</span>
+          </button>
           <button class="nav-btn">Our Honey</button>
           <button class="nav-btn">Trace Honey</button>
           <button class="nav-btn">Facilities</button>
@@ -82,17 +23,74 @@
     </header>
     <main>
       <h1>Best Selling Products</h1>
-      <section class="product-container">
-        <img src="./assets/imgs/honey.jpg" alt="" />
-        <div class="product-info">
-          <div class="product">
-            <span class="product-name">100% Bio Honey</span>
-            <span class="product-sub">Italian, not treated</span>
+      <div class="product-flex">
+        <section class="product-container">
+          <img src="./assets/imgs/honey.jpg" alt="" />
+          <div class="product-info">
+            <div class="product">
+              <span class="product-name">100% Bio Honey</span>
+              <span class="product-sub">Italian, not treated</span>
+            </div>
+            <span class="product-price">7$/kg</span>
           </div>
-          <span class="product-price">7$/kg</span>
-        </div>
-        <button>Add to cart</button>
-      </section>
+          <button>Add to cart</button>
+        </section>
+        <section class="product-container">
+          <img src="./assets/imgs/honey.jpg" alt="" />
+          <div class="product-info">
+            <div class="product">
+              <span class="product-name">100% Bio Honey</span>
+              <span class="product-sub">Italian, not treated</span>
+            </div>
+            <span class="product-price">7$/kg</span>
+          </div>
+          <button>Add to cart</button>
+        </section>
+        <section class="product-container">
+          <img src="./assets/imgs/honey.jpg" alt="" />
+          <div class="product-info">
+            <div class="product">
+              <span class="product-name">100% Bio Honey</span>
+              <span class="product-sub">Italian, not treated</span>
+            </div>
+            <span class="product-price">7$/kg</span>
+          </div>
+          <button>Add to cart</button>
+        </section>
+        <section class="product-container">
+          <img src="./assets/imgs/honey.jpg" alt="" />
+          <div class="product-info">
+            <div class="product">
+              <span class="product-name">100% Bio Honey</span>
+              <span class="product-sub">Italian, not treated</span>
+            </div>
+            <span class="product-price">7$/kg</span>
+          </div>
+          <button>Add to cart</button>
+        </section>
+      </div>
+      <h1>Latest News</h1>
+      <footer class="description">
+        <h2>Our delicious honey</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed felis
+          massa, sagittis sit amet turpis in, pharetra semper metus. Donec sit
+          amet commodo enim. Fusce cursus in tellus ut malesuada. Aenean feugiat
+          ex arcu, eu volutpat lectus rhoncus viverra. Sed pulvinar interdum
+          velit, non tincidunt neque placerat sit amet. Donec efficitur at mi
+          quis lacinia. Mauris orci neque, lobortis ut arcu sed, ullamcorper
+          luctus diam. Duis consequat nisl eget sem bibendum, pulvinar suscipit
+          elit gravida. Nam sollicitudin enim a mauris maximus cursus. Integer
+          porttitor est vitae gravida facilisis. Etiam elementum lectus ac
+          mollis feugiat. Proin lobortis a eros quis vehicula. Donec ullamcorper
+          neque ut nisl aliquam pulvinar. Class aptent taciti sociosqu ad litora
+          torquent per conubia nostra, per inceptos himenaeos. Cras quis
+          placerat enim. Pellentesque quis commodo tortor. Praesent elementum
+          nibh lectus, et cursus nulla mattis sed. Nunc consequat volutpat nisi
+          vel pretium.
+        </p>
+        <img src="./assets/imgs/honey.jpg" alt="" />
+      </footer>
     </main>
   </body>
 </html>
